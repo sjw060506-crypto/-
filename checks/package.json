@@ -1,0 +1,7 @@
+{
+  "name": "club-ledger-browser-check",
+  "private": true,
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}

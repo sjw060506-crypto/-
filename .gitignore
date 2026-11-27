@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+report.json
+test-results.json
+personal-review.txt
+node_modules/
+web-test-output/

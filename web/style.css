@@ -1,0 +1,48 @@
+* { box-sizing: border-box; }
+:root { color-scheme: light; --ink:#19352e; --green:#125640; --muted:#53665d; --line:#d4dfd6; --paper:#f5f6f1; }
+body { margin:0; color:var(--ink); background:var(--paper); font:16px/1.55 "Malgun Gothic","Apple SD Gothic Neo",sans-serif; word-break:keep-all; }
+header { background:#123e32; color:white; }
+.bar, main { max-width:1280px; margin:auto; padding-inline:5%; }
+.bar { height:68px; display:flex; align-items:center; justify-content:space-between; }
+.bar>span { font-size:14px; color:#d8e6da; }
+.brand { font-weight:700; font-size:23px; letter-spacing:-1px; display:flex; align-items:center; gap:11px; }
+.mark { display:flex; height:25px; gap:3px; align-items:end; border-bottom:2px solid #d2e7a3; padding:0 2px 3px; }
+.mark i { width:4px; background:#d2e7a3; height:9px; } .mark i:nth-child(2){height:14px} .mark i:nth-child(3){height:19px}
+main { padding-top:36px; padding-bottom:40px; }
+h1,h2,h3,p { margin:0; } h1 { font-size:clamp(32px,4vw,48px); letter-spacing:-3px; line-height:1.3; }
+.lead { color:var(--muted); margin:9px 0 27px; }
+.layout { display:grid; grid-template-columns:minmax(258px,.78fr) minmax(0,1.8fr); gap:22px; align-items:start; }
+section { border:1px solid var(--line); background:white; border-radius:12px; }
+.input-panel,.results { padding:24px; }
+h2 { font-size:21px; letter-spacing:-1px; } h3 { font-size:18px; letter-spacing:-.6px; }
+.label { display:block; font-size:14px; font-weight:700; margin:21px 0 8px; }
+.file-box { padding:12px; display:flex; align-items:center; gap:8px; justify-content:space-between; background:#fafbf8; border:1px dashed #9aafa2; border-radius:6px; }
+.file-box strong { min-width:0; font-size:13px; overflow-wrap:anywhere; }
+#file { position:absolute; width:1px; height:1px; clip-path:inset(50%); }
+.file-box:focus-within,.file-btn:focus-visible { outline:2px solid var(--green); }
+button,.file-btn { font:inherit; font-size:14px; border:1px solid #9caf9f; color:var(--green); background:white; border-radius:6px; cursor:pointer; padding:8px 13px; font-weight:700; }
+.file-btn { white-space:nowrap; font-size:12px; padding:5px 9px; }
+button:enabled:hover,.file-btn:hover { background:#e4efdf; }
+button:disabled { color:#65766e; border-color:#d1dbd4; background:#ecf0eb; cursor:default; }
+.example { color:var(--green); background:none; border:0; text-decoration:underline; text-underline-offset:3px; padding:9px 0 0; font-weight:500; font-size:13px; }
+input[type=text] { width:100%; border:1px solid #a4b5a9; border-radius:5px; font:inherit; padding:8px 11px; }
+.hint,details,.message,#scope { font-size:13px; color:var(--muted); }
+.hint { margin:7px 0 19px; }
+.primary { background:var(--green); color:white; width:100%; padding:12px; border:0; }
+.primary:enabled:hover { background:#1b6a50; }
+.message:not(:empty) { margin-top:12px; } .message.error { color:#982d20; font-weight:700; }
+details { border-top:1px solid var(--line); margin-top:20px; padding-top:14px; }
+summary { cursor:pointer; } details p { margin-top:8px; font-size:12px; }
+.result-head,.table-head { display:flex; align-items:center; justify-content:space-between; gap:8px; }
+.metrics { display:grid; grid-template-columns:1.3fr 1.1fr .85fr; gap:9px; margin:21px 0 26px; }
+.metrics>div { border-radius:8px; background:#edf2e9; padding:14px 13px; }
+.metrics .total { background:#d5e9c7; }
+.metrics span { display:block; color:#475f50; font-size:13px; }
+.metrics strong { display:block; font-size:clamp(19px,2.2vw,32px); letter-spacing:-1.5px; font-variant-numeric:tabular-nums; overflow-wrap:anywhere; }
+table { width:100%; table-layout:fixed; border-collapse:collapse; margin-top:12px; font-size:14px; }
+th,td { text-align:left; border-bottom:1px solid var(--line); padding:10px 6px; overflow-wrap:anywhere; }
+th { background:#f4f6f1; color:#52675c; font-size:13px; } th:first-child { width:46%; } th:last-child,td:last-child { text-align:right; }
+td:last-child { font-variant-numeric:tabular-nums; font-weight:700; }
+#empty { color:var(--muted); text-align:center; padding:28px 8px; font-size:14px; }
+@media(max-width:830px){ .layout{grid-template-columns:1fr;} main{padding-top:25px;} .metrics{margin:16px 0;} }
+@media(max-width:480px){ .input-panel,.results{padding:17px;} .metrics{gap:5px;} .metrics>div{padding:10px 7px;} .lead{font-size:14px;} }

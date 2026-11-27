@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>정산노트 · 행사 지출 정산</title><link rel="stylesheet" href="/style.css"><script defer src="/app.js"></script></head>
+<body><header><div class="bar"><div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>정산노트</div><span>동아리 회계</span></div></header>
+<main><h1>행사 지출 정산</h1><p class="lead">장부를 검사하고, 선택한 분류의 지출 내역을 보고서로 저장하세요.</p>
+<div class="layout"><section class="input-panel" aria-labelledby="input-title"><h2 id="input-title">장부 불러오기</h2>
+<label class="label" for="file">CSV 파일</label><div class="file-box"><strong id="filename">선택한 파일 없음</strong><label for="file" class="file-btn">파일 선택</label><input id="file" type="file" accept=".csv,text/csv"></div>
+<button class="example" id="sample" type="button">회계팀 예시 불러오기</button>
+<label class="label" for="category">분류 필터</label><input type="text" id="category" placeholder="전체 분류" maxlength="100" autocomplete="off"><p class="hint">예: 인쇄비 · 비워 두면 전체를 합산합니다.</p>
+<button class="primary" id="analyze" disabled>검사 및 정산</button><p class="message" id="status" role="status"></p>
+<details><summary>지원하는 CSV 양식</summary><p>기본 장부 · 항목, 분류, 금액<br>회계팀 · 적요, 계정, 사용금액</p><p>UTF-8, 최대 2 MiB. 첫 줄은 열 이름이며 금액은 0~999999999의 원 단위 정수입니다.</p></details></section>
+<section class="results" aria-labelledby="results-title"><div class="result-head"><h2 id="results-title">정산 결과</h2><button id="save" disabled>JSON 저장</button></div>
+<div class="metrics"><div class="total"><span>총 지출</span><strong id="total">—</strong></div><div><span>건당 평균</span><strong id="average">—</strong></div><div><span>지출 건수</span><strong id="count">—</strong></div></div>
+<div class="table-head"><h3>지출 내역</h3><span id="scope"></span></div><table><thead><tr><th scope="col">항목</th><th scope="col">분류</th><th scope="col">금액</th></tr></thead><tbody id="items"></tbody></table>
+<p id="empty">CSV를 정산하면 지출 내역이 표시됩니다.</p></section></div></main></body></html>

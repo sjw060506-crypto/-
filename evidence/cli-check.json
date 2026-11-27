@@ -1,0 +1,1541 @@
+{
+  "time_kst": "2026-11-27T18:07:40+09:00",
+  "python": "3.12.14",
+  "system": "Windows",
+  "passed": 54,
+  "runs": 54,
+  "records": [
+    {
+      "case": "C01",
+      "title": "기본 장부 전체",
+      "version": "V1",
+      "expected": {
+        "exit": 0,
+        "stdout": "4건 | 합계 43,600원 | 평균 10,900원",
+        "stderr": "",
+        "json": {
+          "filter": null,
+          "count": 4,
+          "total_won": 43600,
+          "average_won": 10900,
+          "items": [
+            {
+              "item": "포스터 인쇄",
+              "category": "인쇄비",
+              "amount_won": 12000
+            },
+            {
+              "item": "이름표 출력",
+              "category": "인쇄비",
+              "amount_won": 6400
+            },
+            {
+              "item": "운영 회의 다과",
+              "category": "회의비",
+              "amount_won": 9600
+            },
+            {
+              "item": "색지, 테이프",
+              "category": "재료비",
+              "amount_won": 15600
+            }
+          ]
+        },
+        "exact_utf8": true
+      },
+      "actual": {
+        "exit": 0,
+        "stdout": "4건 | 합계 43,600원 | 평균 10,900원",
+        "stderr": "",
+        "json": {
+          "filter": null,
+          "count": 4,
+          "total_won": 43600,
+          "average_won": 10900,
+          "items": [
+            {
+              "item": "포스터 인쇄",
+              "category": "인쇄비",
+              "amount_won": 12000
+            },
+            {
+              "item": "이름표 출력",
+              "category": "인쇄비",
+              "amount_won": 6400
+            },
+            {
+              "item": "운영 회의 다과",
+              "category": "회의비",
+              "amount_won": 9600
+            },
+            {
+              "item": "색지, 테이프",
+              "category": "재료비",
+              "amount_won": 15600
+            }
+          ]
+        },
+        "exact_utf8": true
+      },
+      "pass": true
+    },
+    {
+      "case": "C01",
+      "title": "기본 장부 전체",
+      "version": "V2",
+      "expected": {
+        "exit": 0,
+        "stdout": "4건 | 합계 43,600원 | 평균 10,900원",
+        "stderr": "",
+        "json": {
+          "filter": null,
+          "count": 4,
+          "total_won": 43600,
+          "average_won": 10900,
+          "items": [
+            {
+              "item": "포스터 인쇄",
+              "category": "인쇄비",
+              "amount_won": 12000
+            },
+            {
+              "item": "이름표 출력",
+              "category": "인쇄비",
+              "amount_won": 6400
+            },
+            {
+              "item": "운영 회의 다과",
+              "category": "회의비",
+              "amount_won": 9600
+            },
+            {
+              "item": "색지, 테이프",
+              "category": "재료비",
+              "amount_won": 15600
+            }
+          ]
+        },
+        "exact_utf8": true
+      },
+      "actual": {
+        "exit": 0,
+        "stdout": "4건 | 합계 43,600원 | 평균 10,900원",
+        "stderr": "",
+        "json": {
+          "filter": null,
+          "count": 4,
+          "total_won": 43600,
+          "average_won": 10900,
+          "items": [
+            {
+              "item": "포스터 인쇄",
+              "category": "인쇄비",
+              "amount_won": 12000
+            },
+            {
+              "item": "이름표 출력",
+              "category": "인쇄비",
+              "amount_won": 6400
+            },
+            {
+              "item": "운영 회의 다과",
+              "category": "회의비",
+              "amount_won": 9600
+            },
+            {
+              "item": "색지, 테이프",
+              "category": "재료비",
+              "amount_won": 15600
+            }
+          ]
+        },
+        "exact_utf8": true
+      },
+      "pass": true
+    },
+    {
+      "case": "C01",
+      "title": "기본 장부 전체",
+      "version": "V3",
+      "expected": {
+        "exit": 0,
+        "stdout": "4건 | 합계 43,600원 | 평균 10,900원",
+        "stderr": "",
+        "json": {
+          "filter": null,
+          "count": 4,
+          "total_won": 43600,
+          "average_won": 10900,
+          "items": [
+            {
+              "item": "포스터 인쇄",
+              "category": "인쇄비",
+              "amount_won": 12000
+            },
+            {
+              "item": "이름표 출력",
+              "category": "인쇄비",
+              "amount_won": 6400
+            },
+            {
+              "item": "운영 회의 다과",
+              "category": "회의비",
+              "amount_won": 9600
+            },
+            {
+              "item": "색지, 테이프",
+              "category": "재료비",
+              "amount_won": 15600
+            }
+          ]
+        },
+        "exact_utf8": true
+      },
+      "actual": {
+        "exit": 0,
+        "stdout": "4건 | 합계 43,600원 | 평균 10,900원",
+        "stderr": "",
+        "json": {
+          "filter": null,
+          "count": 4,
+          "total_won": 43600,
+          "average_won": 10900,
+          "items": [
+            {
+              "item": "포스터 인쇄",
+              "category": "인쇄비",
+              "amount_won": 12000
+            },
+            {
+              "item": "이름표 출력",
+              "category": "인쇄비",
+              "amount_won": 6400
+            },
+            {
+              "item": "운영 회의 다과",
+              "category": "회의비",
+              "amount_won": 9600
+            },
+            {
+              "item": "색지, 테이프",
+              "category": "재료비",
+              "amount_won": 15600
+            }
+          ]
+        },
+        "exact_utf8": true
+      },
+      "pass": true
+    },
+    {
+      "case": "C02",
+      "title": "분류 공백 제거와 일치 필터",
+      "version": "V1",
+      "expected": {
+        "exit": 0,
+        "stdout": "2건 | 합계 18,400원 | 평균 9,200원",
+        "stderr": "",
+        "json": {
+          "filter": "인쇄비",
+          "count": 2,
+          "total_won": 18400,
+          "average_won": 9200,
+          "items": [
+            {
+              "item": "포스터 인쇄",
+              "category": "인쇄비",
+              "amount_won": 12000
+            },
+            {
+              "item": "이름표 출력",
+              "category": "인쇄비",
+              "amount_won": 6400
+            }
+          ]
+        },
+        "exact_utf8": true
+      },
+      "actual": {
+        "exit": 0,
+        "stdout": "2건 | 합계 18,400원 | 평균 9,200원",
+        "stderr": "",
+        "json": {
+          "filter": "인쇄비",
+          "count": 2,
+          "total_won": 18400,
+          "average_won": 9200,
+          "items": [
+            {
+              "item": "포스터 인쇄",
+              "category": "인쇄비",
+              "amount_won": 12000
+            },
+            {
+              "item": "이름표 출력",
+              "category": "인쇄비",
+              "amount_won": 6400
+            }
+          ]
+        },
+        "exact_utf8": true
+      },
+      "pass": true
+    },
+    {
+      "case": "C02",
+      "title": "분류 공백 제거와 일치 필터",
+      "version": "V2",
+      "expected": {
+        "exit": 0,
+        "stdout": "2건 | 합계 18,400원 | 평균 9,200원",
+        "stderr": "",
+        "json": {
+          "filter": "인쇄비",
+          "count": 2,
+          "total_won": 18400,
+          "average_won": 9200,
+          "items": [
+            {
+              "item": "포스터 인쇄",
+              "category": "인쇄비",
+              "amount_won": 12000
+            },
+            {
+              "item": "이름표 출력",
+              "category": "인쇄비",
+              "amount_won": 6400
+            }
+          ]
+        },
+        "exact_utf8": true
+      },
+      "actual": {
+        "exit": 0,
+        "stdout": "2건 | 합계 18,400원 | 평균 9,200원",
+        "stderr": "",
+        "json": {
+          "filter": "인쇄비",
+          "count": 2,
+          "total_won": 18400,
+          "average_won": 9200,
+          "items": [
+            {
+              "item": "포스터 인쇄",
+              "category": "인쇄비",
+              "amount_won": 12000
+            },
+            {
+              "item": "이름표 출력",
+              "category": "인쇄비",
+              "amount_won": 6400
+            }
+          ]
+        },
+        "exact_utf8": true
+      },
+      "pass": true
+    },
+    {
+      "case": "C02",
+      "title": "분류 공백 제거와 일치 필터",
+      "version": "V3",
+      "expected": {
+        "exit": 0,
+        "stdout": "2건 | 합계 18,400원 | 평균 9,200원",
+        "stderr": "",
+        "json": {
+          "filter": "인쇄비",
+          "count": 2,
+          "total_won": 18400,
+          "average_won": 9200,
+          "items": [
+            {
+              "item": "포스터 인쇄",
+              "category": "인쇄비",
+              "amount_won": 12000
+            },
+            {
+              "item": "이름표 출력",
+              "category": "인쇄비",
+              "amount_won": 6400
+            }
+          ]
+        },
+        "exact_utf8": true
+      },
+      "actual": {
+        "exit": 0,
+        "stdout": "2건 | 합계 18,400원 | 평균 9,200원",
+        "stderr": "",
+        "json": {
+          "filter": "인쇄비",
+          "count": 2,
+          "total_won": 18400,
+          "average_won": 9200,
+          "items": [
+            {
+              "item": "포스터 인쇄",
+              "category": "인쇄비",
+              "amount_won": 12000
+            },
+            {
+              "item": "이름표 출력",
+              "category": "인쇄비",
+              "amount_won": 6400
+            }
+          ]
+        },
+        "exact_utf8": true
+      },
+      "pass": true
+    },
+    {
+      "case": "C03",
+      "title": "헤더만 있는 장부",
+      "version": "V1",
+      "expected": {
+        "exit": 0,
+        "stdout": "0건 | 합계 0원 | 평균 0원",
+        "stderr": "",
+        "json": {
+          "filter": null,
+          "count": 0,
+          "total_won": 0,
+          "average_won": 0,
+          "items": []
+        },
+        "exact_utf8": true
+      },
+      "actual": {
+        "exit": 0,
+        "stdout": "0건 | 합계 0원 | 평균 0원",
+        "stderr": "",
+        "json": {
+          "filter": null,
+          "count": 0,
+          "total_won": 0,
+          "average_won": 0,
+          "items": []
+        },
+        "exact_utf8": true
+      },
+      "pass": true
+    },
+    {
+      "case": "C03",
+      "title": "헤더만 있는 장부",
+      "version": "V2",
+      "expected": {
+        "exit": 0,
+        "stdout": "0건 | 합계 0원 | 평균 0원",
+        "stderr": "",
+        "json": {
+          "filter": null,
+          "count": 0,
+          "total_won": 0,
+          "average_won": 0,
+          "items": []
+        },
+        "exact_utf8": true
+      },
+      "actual": {
+        "exit": 0,
+        "stdout": "0건 | 합계 0원 | 평균 0원",
+        "stderr": "",
+        "json": {
+          "filter": null,
+          "count": 0,
+          "total_won": 0,
+          "average_won": 0,
+          "items": []
+        },
+        "exact_utf8": true
+      },
+      "pass": true
+    },
+    {
+      "case": "C03",
+      "title": "헤더만 있는 장부",
+      "version": "V3",
+      "expected": {
+        "exit": 0,
+        "stdout": "0건 | 합계 0원 | 평균 0원",
+        "stderr": "",
+        "json": {
+          "filter": null,
+          "count": 0,
+          "total_won": 0,
+          "average_won": 0,
+          "items": []
+        },
+        "exact_utf8": true
+      },
+      "actual": {
+        "exit": 0,
+        "stdout": "0건 | 합계 0원 | 평균 0원",
+        "stderr": "",
+        "json": {
+          "filter": null,
+          "count": 0,
+          "total_won": 0,
+          "average_won": 0,
+          "items": []
+        },
+        "exact_utf8": true
+      },
+      "pass": true
+    },
+    {
+      "case": "C04",
+      "title": "일치 분류 없음",
+      "version": "V1",
+      "expected": {
+        "exit": 0,
+        "stdout": "0건 | 합계 0원 | 평균 0원",
+        "stderr": "",
+        "json": {
+          "filter": "배송비",
+          "count": 0,
+          "total_won": 0,
+          "average_won": 0,
+          "items": []
+        },
+        "exact_utf8": true
+      },
+      "actual": {
+        "exit": 0,
+        "stdout": "0건 | 합계 0원 | 평균 0원",
+        "stderr": "",
+        "json": {
+          "filter": "배송비",
+          "count": 0,
+          "total_won": 0,
+          "average_won": 0,
+          "items": []
+        },
+        "exact_utf8": true
+      },
+      "pass": true
+    },
+    {
+      "case": "C04",
+      "title": "일치 분류 없음",
+      "version": "V2",
+      "expected": {
+        "exit": 0,
+        "stdout": "0건 | 합계 0원 | 평균 0원",
+        "stderr": "",
+        "json": {
+          "filter": "배송비",
+          "count": 0,
+          "total_won": 0,
+          "average_won": 0,
+          "items": []
+        },
+        "exact_utf8": true
+      },
+      "actual": {
+        "exit": 0,
+        "stdout": "0건 | 합계 0원 | 평균 0원",
+        "stderr": "",
+        "json": {
+          "filter": "배송비",
+          "count": 0,
+          "total_won": 0,
+          "average_won": 0,
+          "items": []
+        },
+        "exact_utf8": true
+      },
+      "pass": true
+    },
+    {
+      "case": "C04",
+      "title": "일치 분류 없음",
+      "version": "V3",
+      "expected": {
+        "exit": 0,
+        "stdout": "0건 | 합계 0원 | 평균 0원",
+        "stderr": "",
+        "json": {
+          "filter": "배송비",
+          "count": 0,
+          "total_won": 0,
+          "average_won": 0,
+          "items": []
+        },
+        "exact_utf8": true
+      },
+      "actual": {
+        "exit": 0,
+        "stdout": "0건 | 합계 0원 | 평균 0원",
+        "stderr": "",
+        "json": {
+          "filter": "배송비",
+          "count": 0,
+          "total_won": 0,
+          "average_won": 0,
+          "items": []
+        },
+        "exact_utf8": true
+      },
+      "pass": true
+    },
+    {
+      "case": "C05",
+      "title": "필터 밖 음수와 이전 결과 보존",
+      "version": "V1",
+      "expected": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "3행: 금액은 0~999999999 사이의 정수여야 합니다.",
+        "file": "preserved"
+      },
+      "actual": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "3행: 금액은 0~999999999 사이의 정수여야 합니다.",
+        "file": "preserved"
+      },
+      "pass": true
+    },
+    {
+      "case": "C05",
+      "title": "필터 밖 음수와 이전 결과 보존",
+      "version": "V2",
+      "expected": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "3행: 금액은 0~999999999 사이의 정수여야 합니다.",
+        "file": "preserved"
+      },
+      "actual": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "3행: 금액은 0~999999999 사이의 정수여야 합니다.",
+        "file": "preserved"
+      },
+      "pass": true
+    },
+    {
+      "case": "C05",
+      "title": "필터 밖 음수와 이전 결과 보존",
+      "version": "V3",
+      "expected": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "3행: 금액은 0~999999999 사이의 정수여야 합니다.",
+        "file": "preserved"
+      },
+      "actual": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "3행: 금액은 0~999999999 사이의 정수여야 합니다.",
+        "file": "preserved"
+      },
+      "pass": true
+    },
+    {
+      "case": "C06",
+      "title": "중복 헤더와 새 출력 경로",
+      "version": "V1",
+      "expected": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "지원하지 않는 CSV 헤더입니다.",
+        "file": "absent"
+      },
+      "actual": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "지원하지 않는 CSV 헤더입니다.",
+        "file": "absent"
+      },
+      "pass": true
+    },
+    {
+      "case": "C06",
+      "title": "중복 헤더와 새 출력 경로",
+      "version": "V2",
+      "expected": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "지원하지 않는 CSV 헤더입니다.",
+        "file": "absent"
+      },
+      "actual": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "지원하지 않는 CSV 헤더입니다.",
+        "file": "absent"
+      },
+      "pass": true
+    },
+    {
+      "case": "C06",
+      "title": "중복 헤더와 새 출력 경로",
+      "version": "V3",
+      "expected": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "지원하지 않는 CSV 헤더입니다.",
+        "file": "absent"
+      },
+      "actual": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "지원하지 않는 CSV 헤더입니다.",
+        "file": "absent"
+      },
+      "pass": true
+    },
+    {
+      "case": "C07",
+      "title": "잘못된 인코딩",
+      "version": "V1",
+      "expected": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "UTF-8로 저장한 CSV가 필요합니다.",
+        "file": "preserved"
+      },
+      "actual": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "UTF-8로 저장한 CSV가 필요합니다.",
+        "file": "preserved"
+      },
+      "pass": true
+    },
+    {
+      "case": "C07",
+      "title": "잘못된 인코딩",
+      "version": "V2",
+      "expected": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "UTF-8로 저장한 CSV가 필요합니다.",
+        "file": "preserved"
+      },
+      "actual": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "UTF-8로 저장한 CSV가 필요합니다.",
+        "file": "preserved"
+      },
+      "pass": true
+    },
+    {
+      "case": "C07",
+      "title": "잘못된 인코딩",
+      "version": "V3",
+      "expected": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "UTF-8로 저장한 CSV가 필요합니다.",
+        "file": "preserved"
+      },
+      "actual": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "UTF-8로 저장한 CSV가 필요합니다.",
+        "file": "preserved"
+      },
+      "pass": true
+    },
+    {
+      "case": "C08",
+      "title": "0원 포함 평균 0.5원 반올림",
+      "version": "V1",
+      "expected": {
+        "exit": 0,
+        "stdout": "2건 | 합계 1원 | 평균 1원",
+        "stderr": "",
+        "json": {
+          "filter": null,
+          "count": 2,
+          "total_won": 1,
+          "average_won": 1,
+          "items": [
+            {
+              "item": "기부 종이",
+              "category": "재료비",
+              "amount_won": 0
+            },
+            {
+              "item": "봉투",
+              "category": "재료비",
+              "amount_won": 1
+            }
+          ]
+        },
+        "exact_utf8": true
+      },
+      "actual": {
+        "exit": 0,
+        "stdout": "2건 | 합계 1원 | 평균 1원",
+        "stderr": "",
+        "json": {
+          "filter": null,
+          "count": 2,
+          "total_won": 1,
+          "average_won": 1,
+          "items": [
+            {
+              "item": "기부 종이",
+              "category": "재료비",
+              "amount_won": 0
+            },
+            {
+              "item": "봉투",
+              "category": "재료비",
+              "amount_won": 1
+            }
+          ]
+        },
+        "exact_utf8": true
+      },
+      "pass": true
+    },
+    {
+      "case": "C08",
+      "title": "0원 포함 평균 0.5원 반올림",
+      "version": "V2",
+      "expected": {
+        "exit": 0,
+        "stdout": "2건 | 합계 1원 | 평균 1원",
+        "stderr": "",
+        "json": {
+          "filter": null,
+          "count": 2,
+          "total_won": 1,
+          "average_won": 1,
+          "items": [
+            {
+              "item": "기부 종이",
+              "category": "재료비",
+              "amount_won": 0
+            },
+            {
+              "item": "봉투",
+              "category": "재료비",
+              "amount_won": 1
+            }
+          ]
+        },
+        "exact_utf8": true
+      },
+      "actual": {
+        "exit": 0,
+        "stdout": "2건 | 합계 1원 | 평균 1원",
+        "stderr": "",
+        "json": {
+          "filter": null,
+          "count": 2,
+          "total_won": 1,
+          "average_won": 1,
+          "items": [
+            {
+              "item": "기부 종이",
+              "category": "재료비",
+              "amount_won": 0
+            },
+            {
+              "item": "봉투",
+              "category": "재료비",
+              "amount_won": 1
+            }
+          ]
+        },
+        "exact_utf8": true
+      },
+      "pass": true
+    },
+    {
+      "case": "C08",
+      "title": "0원 포함 평균 0.5원 반올림",
+      "version": "V3",
+      "expected": {
+        "exit": 0,
+        "stdout": "2건 | 합계 1원 | 평균 1원",
+        "stderr": "",
+        "json": {
+          "filter": null,
+          "count": 2,
+          "total_won": 1,
+          "average_won": 1,
+          "items": [
+            {
+              "item": "기부 종이",
+              "category": "재료비",
+              "amount_won": 0
+            },
+            {
+              "item": "봉투",
+              "category": "재료비",
+              "amount_won": 1
+            }
+          ]
+        },
+        "exact_utf8": true
+      },
+      "actual": {
+        "exit": 0,
+        "stdout": "2건 | 합계 1원 | 평균 1원",
+        "stderr": "",
+        "json": {
+          "filter": null,
+          "count": 2,
+          "total_won": 1,
+          "average_won": 1,
+          "items": [
+            {
+              "item": "기부 종이",
+              "category": "재료비",
+              "amount_won": 0
+            },
+            {
+              "item": "봉투",
+              "category": "재료비",
+              "amount_won": 1
+            }
+          ]
+        },
+        "exact_utf8": true
+      },
+      "pass": true
+    },
+    {
+      "case": "C09",
+      "title": "파일 없음",
+      "version": "V1",
+      "expected": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "입력 파일이 없습니다.",
+        "file": "preserved"
+      },
+      "actual": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "입력 파일이 없습니다.",
+        "file": "preserved"
+      },
+      "pass": true
+    },
+    {
+      "case": "C09",
+      "title": "파일 없음",
+      "version": "V2",
+      "expected": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "입력 파일이 없습니다.",
+        "file": "preserved"
+      },
+      "actual": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "입력 파일이 없습니다.",
+        "file": "preserved"
+      },
+      "pass": true
+    },
+    {
+      "case": "C09",
+      "title": "파일 없음",
+      "version": "V3",
+      "expected": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "입력 파일이 없습니다.",
+        "file": "preserved"
+      },
+      "actual": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "입력 파일이 없습니다.",
+        "file": "preserved"
+      },
+      "pass": true
+    },
+    {
+      "case": "C10",
+      "title": "행의 열 수 부족",
+      "version": "V1",
+      "expected": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "2행: 열 개수가 헤더와 다릅니다.",
+        "file": "preserved"
+      },
+      "actual": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "2행: 열 개수가 헤더와 다릅니다.",
+        "file": "preserved"
+      },
+      "pass": true
+    },
+    {
+      "case": "C10",
+      "title": "행의 열 수 부족",
+      "version": "V2",
+      "expected": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "2행: 열 개수가 헤더와 다릅니다.",
+        "file": "preserved"
+      },
+      "actual": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "2행: 열 개수가 헤더와 다릅니다.",
+        "file": "preserved"
+      },
+      "pass": true
+    },
+    {
+      "case": "C10",
+      "title": "행의 열 수 부족",
+      "version": "V3",
+      "expected": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "2행: 열 개수가 헤더와 다릅니다.",
+        "file": "preserved"
+      },
+      "actual": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "2행: 열 개수가 헤더와 다릅니다.",
+        "file": "preserved"
+      },
+      "pass": true
+    },
+    {
+      "case": "C11",
+      "title": "입력 경로에 저장 시도",
+      "version": "V1",
+      "expected": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "입력과 출력 파일을 다르게 선택하세요.",
+        "file": "preserved"
+      },
+      "actual": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "입력과 출력 파일을 다르게 선택하세요.",
+        "file": "preserved"
+      },
+      "pass": true
+    },
+    {
+      "case": "C11",
+      "title": "입력 경로에 저장 시도",
+      "version": "V2",
+      "expected": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "입력과 출력 파일을 다르게 선택하세요.",
+        "file": "preserved"
+      },
+      "actual": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "입력과 출력 파일을 다르게 선택하세요.",
+        "file": "preserved"
+      },
+      "pass": true
+    },
+    {
+      "case": "C11",
+      "title": "입력 경로에 저장 시도",
+      "version": "V3",
+      "expected": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "입력과 출력 파일을 다르게 선택하세요.",
+        "file": "preserved"
+      },
+      "actual": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "입력과 출력 파일을 다르게 선택하세요.",
+        "file": "preserved"
+      },
+      "pass": true
+    },
+    {
+      "case": "C12",
+      "title": "파일 크기 상한 초과",
+      "version": "V1",
+      "expected": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "2 MiB 이하의 CSV를 선택하세요.",
+        "file": "preserved"
+      },
+      "actual": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "2 MiB 이하의 CSV를 선택하세요.",
+        "file": "preserved"
+      },
+      "pass": true
+    },
+    {
+      "case": "C12",
+      "title": "파일 크기 상한 초과",
+      "version": "V2",
+      "expected": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "2 MiB 이하의 CSV를 선택하세요.",
+        "file": "preserved"
+      },
+      "actual": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "2 MiB 이하의 CSV를 선택하세요.",
+        "file": "preserved"
+      },
+      "pass": true
+    },
+    {
+      "case": "C12",
+      "title": "파일 크기 상한 초과",
+      "version": "V3",
+      "expected": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "2 MiB 이하의 CSV를 선택하세요.",
+        "file": "preserved"
+      },
+      "actual": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "2 MiB 이하의 CSV를 선택하세요.",
+        "file": "preserved"
+      },
+      "pass": true
+    },
+    {
+      "case": "C13",
+      "title": "빈 항목명",
+      "version": "V1",
+      "expected": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "2행: 항목과 분류를 입력하세요.",
+        "file": "preserved"
+      },
+      "actual": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "2행: 항목과 분류를 입력하세요.",
+        "file": "preserved"
+      },
+      "pass": true
+    },
+    {
+      "case": "C13",
+      "title": "빈 항목명",
+      "version": "V2",
+      "expected": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "2행: 항목과 분류를 입력하세요.",
+        "file": "preserved"
+      },
+      "actual": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "2행: 항목과 분류를 입력하세요.",
+        "file": "preserved"
+      },
+      "pass": true
+    },
+    {
+      "case": "C13",
+      "title": "빈 항목명",
+      "version": "V3",
+      "expected": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "2행: 항목과 분류를 입력하세요.",
+        "file": "preserved"
+      },
+      "actual": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "2행: 항목과 분류를 입력하세요.",
+        "file": "preserved"
+      },
+      "pass": true
+    },
+    {
+      "case": "C14",
+      "title": "닫히지 않은 따옴표",
+      "version": "V1",
+      "expected": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "2행: CSV 문법을 확인하세요.",
+        "file": "preserved"
+      },
+      "actual": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "2행: CSV 문법을 확인하세요.",
+        "file": "preserved"
+      },
+      "pass": true
+    },
+    {
+      "case": "C14",
+      "title": "닫히지 않은 따옴표",
+      "version": "V2",
+      "expected": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "2행: CSV 문법을 확인하세요.",
+        "file": "preserved"
+      },
+      "actual": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "2행: CSV 문법을 확인하세요.",
+        "file": "preserved"
+      },
+      "pass": true
+    },
+    {
+      "case": "C14",
+      "title": "닫히지 않은 따옴표",
+      "version": "V3",
+      "expected": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "2행: CSV 문법을 확인하세요.",
+        "file": "preserved"
+      },
+      "actual": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "2행: CSV 문법을 확인하세요.",
+        "file": "preserved"
+      },
+      "pass": true
+    },
+    {
+      "case": "C15",
+      "title": "빈 파일",
+      "version": "V1",
+      "expected": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "지원하지 않는 CSV 헤더입니다.",
+        "file": "preserved"
+      },
+      "actual": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "지원하지 않는 CSV 헤더입니다.",
+        "file": "preserved"
+      },
+      "pass": true
+    },
+    {
+      "case": "C15",
+      "title": "빈 파일",
+      "version": "V2",
+      "expected": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "지원하지 않는 CSV 헤더입니다.",
+        "file": "preserved"
+      },
+      "actual": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "지원하지 않는 CSV 헤더입니다.",
+        "file": "preserved"
+      },
+      "pass": true
+    },
+    {
+      "case": "C15",
+      "title": "빈 파일",
+      "version": "V3",
+      "expected": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "지원하지 않는 CSV 헤더입니다.",
+        "file": "preserved"
+      },
+      "actual": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "지원하지 않는 CSV 헤더입니다.",
+        "file": "preserved"
+      },
+      "pass": true
+    },
+    {
+      "case": "N01",
+      "title": "회계팀 양식 전체",
+      "version": "V1",
+      "expected": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "지원하지 않는 CSV 헤더입니다.",
+        "file": "preserved"
+      },
+      "actual": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "지원하지 않는 CSV 헤더입니다.",
+        "file": "preserved"
+      },
+      "pass": true
+    },
+    {
+      "case": "N01",
+      "title": "회계팀 양식 전체",
+      "version": "V2",
+      "expected": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "지원하지 않는 CSV 헤더입니다.",
+        "file": "preserved"
+      },
+      "actual": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "지원하지 않는 CSV 헤더입니다.",
+        "file": "preserved"
+      },
+      "pass": true
+    },
+    {
+      "case": "N01",
+      "title": "회계팀 양식 전체",
+      "version": "V3",
+      "expected": {
+        "exit": 0,
+        "stdout": "4건 | 합계 43,600원 | 평균 10,900원",
+        "stderr": "",
+        "json": {
+          "filter": null,
+          "count": 4,
+          "total_won": 43600,
+          "average_won": 10900,
+          "items": [
+            {
+              "item": "포스터 인쇄",
+              "category": "인쇄비",
+              "amount_won": 12000
+            },
+            {
+              "item": "이름표 출력",
+              "category": "인쇄비",
+              "amount_won": 6400
+            },
+            {
+              "item": "운영 회의 다과",
+              "category": "회의비",
+              "amount_won": 9600
+            },
+            {
+              "item": "색지, 테이프",
+              "category": "재료비",
+              "amount_won": 15600
+            }
+          ]
+        },
+        "exact_utf8": true
+      },
+      "actual": {
+        "exit": 0,
+        "stdout": "4건 | 합계 43,600원 | 평균 10,900원",
+        "stderr": "",
+        "json": {
+          "filter": null,
+          "count": 4,
+          "total_won": 43600,
+          "average_won": 10900,
+          "items": [
+            {
+              "item": "포스터 인쇄",
+              "category": "인쇄비",
+              "amount_won": 12000
+            },
+            {
+              "item": "이름표 출력",
+              "category": "인쇄비",
+              "amount_won": 6400
+            },
+            {
+              "item": "운영 회의 다과",
+              "category": "회의비",
+              "amount_won": 9600
+            },
+            {
+              "item": "색지, 테이프",
+              "category": "재료비",
+              "amount_won": 15600
+            }
+          ]
+        },
+        "exact_utf8": true
+      },
+      "pass": true
+    },
+    {
+      "case": "N02",
+      "title": "회계팀 양식 필터",
+      "version": "V1",
+      "expected": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "지원하지 않는 CSV 헤더입니다.",
+        "file": "preserved"
+      },
+      "actual": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "지원하지 않는 CSV 헤더입니다.",
+        "file": "preserved"
+      },
+      "pass": true
+    },
+    {
+      "case": "N02",
+      "title": "회계팀 양식 필터",
+      "version": "V2",
+      "expected": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "지원하지 않는 CSV 헤더입니다.",
+        "file": "preserved"
+      },
+      "actual": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "지원하지 않는 CSV 헤더입니다.",
+        "file": "preserved"
+      },
+      "pass": true
+    },
+    {
+      "case": "N02",
+      "title": "회계팀 양식 필터",
+      "version": "V3",
+      "expected": {
+        "exit": 0,
+        "stdout": "2건 | 합계 18,400원 | 평균 9,200원",
+        "stderr": "",
+        "json": {
+          "filter": "인쇄비",
+          "count": 2,
+          "total_won": 18400,
+          "average_won": 9200,
+          "items": [
+            {
+              "item": "포스터 인쇄",
+              "category": "인쇄비",
+              "amount_won": 12000
+            },
+            {
+              "item": "이름표 출력",
+              "category": "인쇄비",
+              "amount_won": 6400
+            }
+          ]
+        },
+        "exact_utf8": true
+      },
+      "actual": {
+        "exit": 0,
+        "stdout": "2건 | 합계 18,400원 | 평균 9,200원",
+        "stderr": "",
+        "json": {
+          "filter": "인쇄비",
+          "count": 2,
+          "total_won": 18400,
+          "average_won": 9200,
+          "items": [
+            {
+              "item": "포스터 인쇄",
+              "category": "인쇄비",
+              "amount_won": 12000
+            },
+            {
+              "item": "이름표 출력",
+              "category": "인쇄비",
+              "amount_won": 6400
+            }
+          ]
+        },
+        "exact_utf8": true
+      },
+      "pass": true
+    },
+    {
+      "case": "N03",
+      "title": "회계팀 양식의 잘못된 금액",
+      "version": "V1",
+      "expected": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "지원하지 않는 CSV 헤더입니다.",
+        "file": "preserved"
+      },
+      "actual": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "지원하지 않는 CSV 헤더입니다.",
+        "file": "preserved"
+      },
+      "pass": true
+    },
+    {
+      "case": "N03",
+      "title": "회계팀 양식의 잘못된 금액",
+      "version": "V2",
+      "expected": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "지원하지 않는 CSV 헤더입니다.",
+        "file": "preserved"
+      },
+      "actual": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "지원하지 않는 CSV 헤더입니다.",
+        "file": "preserved"
+      },
+      "pass": true
+    },
+    {
+      "case": "N03",
+      "title": "회계팀 양식의 잘못된 금액",
+      "version": "V3",
+      "expected": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "3행: 금액은 0~999999999 사이의 정수여야 합니다.",
+        "file": "preserved"
+      },
+      "actual": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "3행: 금액은 0~999999999 사이의 정수여야 합니다.",
+        "file": "preserved"
+      },
+      "pass": true
+    }
+  ]
+}
