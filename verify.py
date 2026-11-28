@@ -66,6 +66,10 @@ def cases():
         Case("N02", "회계팀 양식 필터", finance, "인쇄비", PRINT, new_format=True),
         Case("N03", "회계팀 양식의 잘못된 금액", "사용금액,적요,계정\n12000,포스터 인쇄,인쇄비\n-100,다과,회의비".encode(),
              "인쇄비", AMOUNT_ERROR, new_format=True),
+        Case("P01", "제출자가 수정한 장부의 인쇄비 재정산",
+             (EXAMPLES / "club-reviewed.csv").read_bytes(), "인쇄비",
+             result(2, 19400, 9700,
+                    [("포스터 인쇄", "인쇄비", 12000), ("이름표 출력", "인쇄비", 7400)], "인쇄비")),
     ]
 
 

@@ -10,6 +10,9 @@ body{margin:0;background:#e6ebe7;color:var(--ink);font:10.8pt/1.64 "Malgun Gothi
 .kicker,footer{display:flex;justify-content:space-between;align-items:center;font-size:8.6pt;color:var(--muted)}
 .kicker{border-top:2.5pt solid var(--green);padding-top:2.5mm;letter-spacing:.25px;margin-bottom:8mm}
 .kicker b{color:var(--green)}
+.review-page h3{margin:3.2mm 0 1.2mm}
+.review-page p{line-height:1.48}
+.review-page .tight td,.review-page .tight th{padding:1.5mm 1.8mm}
 footer{position:absolute;left:17mm;right:17mm;bottom:9mm;border-top:.7pt solid var(--rule);padding-top:2mm}
 h1,h2,h3,p,figure,pre{margin:0}
 h1{font-size:34pt;line-height:1.2;letter-spacing:-2.6px;color:var(--green);margin:1mm 0 3mm}
@@ -118,23 +121,29 @@ def analyze(data, category=""):
 <p>세 버전에서 기존 15개와 새 양식 3개를 각각 실행했다. 총 54회 중 54회가 예상과 일치했다. 회계팀 장부를 받아들이기 시작한 시점은 V3다.</p>
 <footer><span>정산노트 · 행사 지출 CSV 정산 도구</span><b>4 / 5</b></footer></section>
 
-<section class="page">
+<section class="page review-page">
 <div class="kicker"><b>정산노트</b><span>검토 기록과 참고 자료</span></div>
 <h2><span class="num">5.</span>AI 기록·장단점</h2>
 <h3>설계에서 얻은 점과 남은 한계</h3>
-<p>회계팀 장부를 추가하면서 집계 함수를 다시 작성할 필요가 없었다. 같은 금액 오류가 두 양식에서 같은 줄 번호와 문구로 보고되어, 총무는 장부 종류와 관계없이 같은 방식으로 수정할 수 있다. 반면 양식이 하나뿐이면 열 대응 객체와 실행 모듈을 따라가는 비용이 생긴다. 환불처럼 음수에 다른 의미가 있는 장부를 받으려면 열 이름과 함께 검증·집계 규칙도 다시 설계해야 한다.</p>
+<p>회계팀 장부를 추가할 때 집계 함수를 그대로 썼다. 두 양식에 같은 검사 규칙을 적용해 총무는 같은 안내를 보고 금액 오류를 고칠 수 있다. 양식이 하나뿐이면 열 대응 객체까지 따라가는 일이 번거롭다. 환불 장부를 받으려면 음수의 의미와 합산 규칙도 정해야 한다.</p>
 <h3>AI 사용과 검토 내역</h3>
 <table class="tight"><colgroup><col style="width:23%"><col></colgroup><tbody>
 <tr><td><strong>도구·요청</strong></td><td>OpenAI Codex. 주요 요청은 “가산점을 다 챙기면서 평가기준 잘 만족하는 주제로 만점을 받을 수 있도록 결과물을 만들어줘”였다.</td></tr>
 <tr><td><strong>적용한 제안</strong></td><td>‘데이터 점검·보고서’ 주제와 Adapter를 선택했다. 코드 작성, 예시 데이터, 검사기, 웹 앱, 레포트 초안에 AI를 사용했다.</td></tr>
 <tr><td><strong>구현 중 조정</strong></td><td>데스크톱 화면을 시도했으나 이 환경에서 Tk 초기화가 실패했다. 같은 Python 분석 함수를 호출하는 로컬 웹 화면으로 구현하고 실제 다운로드까지 검사했다.</td></tr>
-<tr><td><strong>AI 실행 기록</strong></td><td>Windows · Python 3.12.14. CLI 비교 54/54. Chrome에서 예시 정산·다운로드·필터 변경·잘못된 파일 처리 등을 확인한 8개 점검도 모두 통과했다.</td></tr>
+<tr><td><strong>AI 실행 기록</strong></td><td>Windows · Python 3.12.14. 기존 CLI 검사 54회와 본인 검토 사례 P01의 세 버전 재검사 3회가 모두 통과했다. Chrome에서도 기존 8건과 P01 1건을 확인했다.</td></tr>
 </tbody></table>
 <h3>제출자 본인의 검토 기록</h3>
-<p id="personal" contenteditable="true" role="textbox" aria-label="제출자의 실제 검토 기록">위 실행과 검사는 Codex가 수행했다. 제출자 본인의 별도 실행·수정 내용은 아직 기록되지 않았다.</p>
+<p id="personal" contenteditable="true" role="textbox" aria-label="제출자의 실제 검토 기록">club.csv 복사본에서 ‘이름표 출력’ 금액을 6,400원에서 7,400원으로 바꿨다. 인쇄비 지출은 여전히 2건이므로 합계는 18,400원에서 19,400원으로, 건당 평균은 9,200원에서 9,700원으로 오를 것으로 예상했다. 수정한 파일을 앱에서 다시 열고 ‘인쇄비’로 정산한 결과, 화면에 2건·합계 19,400원·평균 9,700원이 표시되어 예상과 일치했다.</p>
+<h3>P01 · 같은 입력으로 다시 확인한 결과</h3>
+<table class="tight"><colgroup><col style="width:29%"><col style="width:24%"><col style="width:23%"><col></colgroup><thead><tr><th>인쇄비 2건</th><th>예상 합계 / 평균</th><th>CLI 저장값</th><th>웹 화면·저장값</th></tr></thead><tbody>
+<tr><td>수정 전 · 6,400원</td><td>18,400 / 9,200원</td><td>18,400 / 9,200원</td><td>18,400 / 9,200원</td></tr>
+<tr><td>수정 후 · 7,400원</td><td>19,400 / 9,700원</td><td>19,400 / 9,700원</td><td>19,400 / 9,700원</td></tr>
+</tbody></table>
+<p class="evidence">Codex가 수정 복사본 <code>examples/club-reviewed.csv</code>로 재실행했다. 웹 화면과 내려받은 JSON의 예상값·관찰값은 <code>evidence/personal-check.json</code>에 담았다.</p>
 <h3>실행 근거와 출처</h3>
 <ul class="refs">
-<li><code>evidence/cli-check.json</code>과 <code>web-check.json</code>에 예상·실측값을 기록했다. 같은 폴더의 <code>app-result.png</code>와 <code>report.json</code>은 실제 화면과 그 화면에서 내려받은 파일이다.</li>
+<li><code>evidence/cli-check.json</code>의 C02와 P01에서 수정 전후의 CLI 기록을 확인할 수 있다. 같은 폴더의 <code>personal-after.png</code>는 P01 재실행 화면이다.</li>
 <li>강의 11-3 「Adapter와 Facade」, 4쪽 ‘인터페이스의 구성’, 12쪽 ‘변환 함수와 Adapter’. 외부 장부와 내부 지출 객체 사이의 변환 설계에 참고했다.</li>
 <li>강의 13-1 「AI 평가 방법과 예외 처리 테스트」, 12쪽 ‘고친 기능과 기존 기능을 함께 실행’, 20쪽 ‘반환값·예외 종류·명단을 비교하는 채점 코드’. 회귀 및 파일 상태 검사의 근거다.</li>
 <li>Python 3.12 표준 라이브러리 문서. 따옴표가 있는 CSV 행 읽기와 결과 파일 교체에 참고했다. <a href="https://docs.python.org/3.12/library/csv.html#csv.reader">csv.reader</a> · <a href="https://docs.python.org/3.12/library/os.html#os.replace">os.replace</a></li>

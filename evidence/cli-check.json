@@ -1,9 +1,9 @@
 {
-  "time_kst": "2026-11-27T18:07:40+09:00",
+  "time_kst": "2026-11-28T01:36:08+09:00",
   "python": "3.12.14",
   "system": "Windows",
-  "passed": 54,
-  "runs": 54,
+  "passed": 57,
+  "runs": 57,
   "records": [
     {
       "case": "C01",
@@ -1534,6 +1534,168 @@
         "stdout": "",
         "stderr": "3행: 금액은 0~999999999 사이의 정수여야 합니다.",
         "file": "preserved"
+      },
+      "pass": true
+    },
+    {
+      "case": "P01",
+      "title": "제출자가 수정한 장부의 인쇄비 재정산",
+      "version": "V1",
+      "expected": {
+        "exit": 0,
+        "stdout": "2건 | 합계 19,400원 | 평균 9,700원",
+        "stderr": "",
+        "json": {
+          "filter": "인쇄비",
+          "count": 2,
+          "total_won": 19400,
+          "average_won": 9700,
+          "items": [
+            {
+              "item": "포스터 인쇄",
+              "category": "인쇄비",
+              "amount_won": 12000
+            },
+            {
+              "item": "이름표 출력",
+              "category": "인쇄비",
+              "amount_won": 7400
+            }
+          ]
+        },
+        "exact_utf8": true
+      },
+      "actual": {
+        "exit": 0,
+        "stdout": "2건 | 합계 19,400원 | 평균 9,700원",
+        "stderr": "",
+        "json": {
+          "filter": "인쇄비",
+          "count": 2,
+          "total_won": 19400,
+          "average_won": 9700,
+          "items": [
+            {
+              "item": "포스터 인쇄",
+              "category": "인쇄비",
+              "amount_won": 12000
+            },
+            {
+              "item": "이름표 출력",
+              "category": "인쇄비",
+              "amount_won": 7400
+            }
+          ]
+        },
+        "exact_utf8": true
+      },
+      "pass": true
+    },
+    {
+      "case": "P01",
+      "title": "제출자가 수정한 장부의 인쇄비 재정산",
+      "version": "V2",
+      "expected": {
+        "exit": 0,
+        "stdout": "2건 | 합계 19,400원 | 평균 9,700원",
+        "stderr": "",
+        "json": {
+          "filter": "인쇄비",
+          "count": 2,
+          "total_won": 19400,
+          "average_won": 9700,
+          "items": [
+            {
+              "item": "포스터 인쇄",
+              "category": "인쇄비",
+              "amount_won": 12000
+            },
+            {
+              "item": "이름표 출력",
+              "category": "인쇄비",
+              "amount_won": 7400
+            }
+          ]
+        },
+        "exact_utf8": true
+      },
+      "actual": {
+        "exit": 0,
+        "stdout": "2건 | 합계 19,400원 | 평균 9,700원",
+        "stderr": "",
+        "json": {
+          "filter": "인쇄비",
+          "count": 2,
+          "total_won": 19400,
+          "average_won": 9700,
+          "items": [
+            {
+              "item": "포스터 인쇄",
+              "category": "인쇄비",
+              "amount_won": 12000
+            },
+            {
+              "item": "이름표 출력",
+              "category": "인쇄비",
+              "amount_won": 7400
+            }
+          ]
+        },
+        "exact_utf8": true
+      },
+      "pass": true
+    },
+    {
+      "case": "P01",
+      "title": "제출자가 수정한 장부의 인쇄비 재정산",
+      "version": "V3",
+      "expected": {
+        "exit": 0,
+        "stdout": "2건 | 합계 19,400원 | 평균 9,700원",
+        "stderr": "",
+        "json": {
+          "filter": "인쇄비",
+          "count": 2,
+          "total_won": 19400,
+          "average_won": 9700,
+          "items": [
+            {
+              "item": "포스터 인쇄",
+              "category": "인쇄비",
+              "amount_won": 12000
+            },
+            {
+              "item": "이름표 출력",
+              "category": "인쇄비",
+              "amount_won": 7400
+            }
+          ]
+        },
+        "exact_utf8": true
+      },
+      "actual": {
+        "exit": 0,
+        "stdout": "2건 | 합계 19,400원 | 평균 9,700원",
+        "stderr": "",
+        "json": {
+          "filter": "인쇄비",
+          "count": 2,
+          "total_won": 19400,
+          "average_won": 9700,
+          "items": [
+            {
+              "item": "포스터 인쇄",
+              "category": "인쇄비",
+              "amount_won": 12000
+            },
+            {
+              "item": "이름표 출력",
+              "category": "인쇄비",
+              "amount_won": 7400
+            }
+          ]
+        },
+        "exact_utf8": true
       },
       "pass": true
     }

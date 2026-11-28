@@ -1,6 +1,6 @@
 {
   "browser": "157.0.8103.79",
-  "checks": 8,
+  "checks": 9,
   "records": [
     {
       "action": "회계팀 예시 불러오기 → 검사",
@@ -43,6 +43,133 @@
         2,
         "9,200원"
       ]
+    },
+    {
+      "action": "P01 · 이름표 출력 금액 수정 전후의 화면 및 다운로드 JSON",
+      "expected": {
+        "before": {
+          "screen": {
+            "category": "인쇄비",
+            "count": "2건",
+            "total": "18,400원",
+            "average": "9,200원",
+            "rows": [
+              "포스터 인쇄인쇄비12,000원",
+              "이름표 출력인쇄비6,400원"
+            ]
+          },
+          "saved": {
+            "filter": "인쇄비",
+            "count": 2,
+            "total_won": 18400,
+            "average_won": 9200,
+            "items": [
+              {
+                "item": "포스터 인쇄",
+                "category": "인쇄비",
+                "amount_won": 12000
+              },
+              {
+                "item": "이름표 출력",
+                "category": "인쇄비",
+                "amount_won": 6400
+              }
+            ]
+          }
+        },
+        "after": {
+          "screen": {
+            "category": "인쇄비",
+            "count": "2건",
+            "total": "19,400원",
+            "average": "9,700원",
+            "rows": [
+              "포스터 인쇄인쇄비12,000원",
+              "이름표 출력인쇄비7,400원"
+            ]
+          },
+          "saved": {
+            "filter": "인쇄비",
+            "count": 2,
+            "total_won": 19400,
+            "average_won": 9700,
+            "items": [
+              {
+                "item": "포스터 인쇄",
+                "category": "인쇄비",
+                "amount_won": 12000
+              },
+              {
+                "item": "이름표 출력",
+                "category": "인쇄비",
+                "amount_won": 7400
+              }
+            ]
+          }
+        }
+      },
+      "actual": {
+        "before": {
+          "screen": {
+            "category": "인쇄비",
+            "count": "2건",
+            "total": "18,400원",
+            "average": "9,200원",
+            "rows": [
+              "포스터 인쇄인쇄비12,000원",
+              "이름표 출력인쇄비6,400원"
+            ]
+          },
+          "saved": {
+            "filter": "인쇄비",
+            "count": 2,
+            "total_won": 18400,
+            "average_won": 9200,
+            "items": [
+              {
+                "item": "포스터 인쇄",
+                "category": "인쇄비",
+                "amount_won": 12000
+              },
+              {
+                "item": "이름표 출력",
+                "category": "인쇄비",
+                "amount_won": 6400
+              }
+            ]
+          }
+        },
+        "after": {
+          "screen": {
+            "category": "인쇄비",
+            "count": "2건",
+            "total": "19,400원",
+            "average": "9,700원",
+            "rows": [
+              "포스터 인쇄인쇄비12,000원",
+              "이름표 출력인쇄비7,400원"
+            ]
+          },
+          "saved": {
+            "filter": "인쇄비",
+            "count": 2,
+            "total_won": 19400,
+            "average_won": 9700,
+            "items": [
+              {
+                "item": "포스터 인쇄",
+                "category": "인쇄비",
+                "amount_won": 12000
+              },
+              {
+                "item": "이름표 출력",
+                "category": "인쇄비",
+                "amount_won": 7400
+              }
+            ]
+          }
+        }
+      }
     },
     {
       "action": "사용자 파일의 필터 밖 오류와 저장 차단",

@@ -2,6 +2,7 @@ const { chromium } = require("playwright");
 const fs = require("node:fs");
 const path = require("node:path");
 const assert = require("node:assert/strict");
+const { createHash } = require("node:crypto");
 
 (async function verify() {
     const root = path.resolve(__dirname, "..");
@@ -37,6 +38,54 @@ const assert = require("node:assert/strict");
         await id("analyze").click();
         await page.waitForFunction(() => document.querySelector("#total").textContent === "18,400원");
         check("인쇄비 필터",[2,"9,200원"],[await page.locator("#items tr").count(),await id("average").innerText()]);
+
+        // 같은 분류 필터에서 원본과 제출자가 수정한 CSV를 각각 새로 연다.
+        async function inspectPrintLedger(fileName) {
+            const csvPath = path.join(root, "examples", fileName);
+            await id("file").setInputFiles(csvPath);
+            await id("analyze").click();
+            await page.waitForFunction(() => !document.querySelector("#save").disabled);
+            const screen = {
+                category: await id("scope").innerText(),
+                count: await id("count").innerText(),
+                total: await id("total").innerText(),
+                average: await id("average").innerText(),
+                rows: await page.locator("#items tr").allTextContents()
+            };
+            const nextDownload = page.waitForEvent("download");
+            await id("save").click();
+            const downloaded = await (await nextDownload).path();
+            return {
+                input: "examples/" + fileName,
+                sha256: createHash("sha256").update(fs.readFileSync(csvPath)).digest("hex"),
+                screen,
+                saved: JSON.parse(fs.readFileSync(downloaded, "utf8"))
+            };
+        }
+        const before = await inspectPrintLedger("club.csv");
+        const after = await inspectPrintLedger("club-reviewed.csv");
+        function expectedPrintResult(amount, total, average) {
+            const won = value => value.toLocaleString("ko-KR") + "원";
+            return {
+                screen: {category:"인쇄비",count:"2건",total:won(total),average:won(average),
+                         rows:["포스터 인쇄인쇄비12,000원","이름표 출력인쇄비"+won(amount)]},
+                saved: {filter:"인쇄비",count:2,total_won:total,average_won:average,
+                        items:[{item:"포스터 인쇄",category:"인쇄비",amount_won:12000},
+                               {item:"이름표 출력",category:"인쇄비",amount_won:amount}]}
+            };
+        }
+        const expected = {before:expectedPrintResult(6400,18400,9200),
+                          after:expectedPrintResult(7400,19400,9700)};
+        const observed = {before:{screen:before.screen,saved:before.saved},
+                          after:{screen:after.screen,saved:after.saved}};
+        check("P01 · 이름표 출력 금액 수정 전후의 화면 및 다운로드 JSON",expected,observed);
+        await page.screenshot({path:path.join(evidence,"personal-after.png")});
+        fs.writeFileSync(path.join(evidence,"personal-check.json"),JSON.stringify({
+            case:"P01", run_at_utc:new Date().toISOString(), browser:browser.version(),
+            recorded_by:"Codex가 제출자의 검토 사례를 브라우저 자동 검사로 재실행",
+            category:"인쇄비", edit:{item:"이름표 출력",before_won:6400,after_won:7400},
+            expected, observed:{before,after}, pass:true
+        },null,2)+"\n");
         await id("file").setInputFiles(path.join(root,"examples","invalid.csv"));
         await id("analyze").click();
         await page.waitForSelector(".message.error");
